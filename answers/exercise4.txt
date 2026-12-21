@@ -1,0 +1,15 @@
+$ MSYS_NO_PATHCONV=1 docker start -ai 906ef1d0aabb
+root@906ef1d0aabb:/# apt-get update && apt-get -y install curl
+...
+Setting up curl (8.18.0-1ubuntu2.9) ...
+root@906ef1d0aabb:/# curl -sL https://deb.nodesource.com/setup_24.x | bash
+...
+2026-12-21 19:45:22 - Repository configured successfully.
+2026-12-21 19:45:22 - To install Node.js, run: apt install nodejs -y
+root@906ef1d0aabb:/# apt install -y nodejs
+...
+root@906ef1d0aabb:/# node /usr/src/app/index.js
+Hello from container
+Hello World
+root@906ef1d0aabb:/# exit
+exit
