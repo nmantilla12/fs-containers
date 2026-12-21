@@ -1,1 +1,39 @@
-Hello from container
+illopis@Jaguar MINGW64 C:/Users/illop/fs-containers (main)
+$ MSYS_NO_PATHCONV=1 docker run -it ubuntu bash
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+
+illopis@Jaguar MINGW64 C:/Users/illop/fs-containers (main)
+$ MSYS_NO_PATHCONV=1 docker run -it ubuntu bash
+root@74d0e90c167b:/# mkdir -p /usr/src/app
+root@74d0e90c167b:/# touch /usr/src/app/index.js
+root@74d0e90c167b:/# ls -la
+total 64
+drwxr-xr-x   1 root root 4096 Dec 21 19:33 .
+drwxr-xr-x   1 root root 4096 Dec 21 19:33 ..
+-rwxr-xr-x   1 root root    0 Dec 21 19:33 .dockerenv
+drwxr-xr-x   2 root root 4096 Nov  6 10:28 .rock
+lrwxrwxrwx   1 root root    7 Apr 20  2026 bin -> usr/bin
+drwxr-xr-x   2 root root 4096 Apr 20  2026 boot
+drwxr-xr-x   5 root root  360 Dec 21 19:33 dev
+drwxr-xr-x   1 root root 4096 Dec 21 19:33 etc
+drwxr-xr-x   3 root root 4096 Nov  6 10:28 home
+lrwxrwxrwx   1 root root    7 Apr 20  2026 lib -> usr/lib
+lrwxrwxrwx   1 root root    9 Apr 20  2026 lib64 -> usr/lib64
+drwxr-xr-x   2 root root 4096 Nov  6 10:27 media
+drwxr-xr-x   2 root root 4096 Nov  6 10:27 mnt
+drwxr-xr-x   2 root root 4096 Nov  6 10:27 opt
+dr-xr-xr-x 307 root root    0 Dec 21 19:33 proc
+drwx------   2 root root 4096 Nov  6 10:28 root
+drwxr-xr-x   4 root root 4096 Nov  6 10:28 run
+lrwxrwxrwx   1 root root    8 Apr 20  2026 sbin -> usr/sbin
+drwxr-xr-x   2 root root 4096 Nov  6 10:27 srv
+dr-xr-xr-x  12 root root    0 Dec 21 19:33 sys
+drwxrwxrwt   2 root root 4096 Nov  6 10:28 tmp
+drwxr-xr-x   1 root root 4096 Nov  6 10:27 usr
+drwxr-xr-x  11 root root 4096 Nov  6 10:28 var
+root@74d0e90c167b:/# ls -la /usr/src/app
+total 8
+drwxr-xr-x 2 root root 4096 Dec 21 19:35 .
+drwxr-xr-x 1 root root 4096 Dec 21 19:33 ..
+-rw-r--r-- 1 root root    0 Dec 21 19:35 index.js
+root@74d0e90c167b:/# exit
