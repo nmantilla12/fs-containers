@@ -1,0 +1,45 @@
+> show dbs
+admin         100.00 KiB
+config        108.00 KiB
+local          72.00 KiB
+the_database   56.00 KiB
+> use the_database
+switched to db the_database
+> show collections
+todos
+> db.todos.find({})
+[
+  {
+    _id: ObjectId('6b29976e506b40ac282d4c77'),
+    text: 'Write code',
+    done: false
+  },
+  {
+    _id: ObjectId('6b29976e506b40ac282d4c78'),
+    text: 'Learn about containers',
+    done: false
+  }
+]
+> db.todos.insertOne({ text: "Increase the number of tools in my tool belt", done: false })
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b29bdfa1bb2cafd75eff7f0')
+}
+> db.todos.find({})
+[
+  {
+    _id: ObjectId('6b29976e506b40ac282d4c77'),
+    text: 'Write code',
+    done: false
+  },
+  {
+    _id: ObjectId('6b29976e506b40ac282d4c78'),
+    text: 'Learn about containers',
+    done: false
+  },
+  {
+    _id: ObjectId('6b29bdfa1bb2cafd75eff7f0'),
+    text: 'Increase the number of tools in my tool belt',
+    done: false
+  }
+]
